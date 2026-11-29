@@ -1,0 +1,14 @@
+[package]
+name = "captcha-solver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rayon = "1.12.0"
+resvg = "0.50.0"
+thiserror = "2.0.21"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+panic = "abort"

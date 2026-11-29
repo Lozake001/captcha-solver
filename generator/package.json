@@ -1,0 +1,9 @@
+{
+  "name": "captcha-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generates labeled svg-captcha samples to train the Rust network",
+  "dependencies": {
+    "svg-captcha": "^1.4.0"
+  }
+}

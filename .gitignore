@@ -1,0 +1,4 @@
+/target
+/data
+/generator/node_modules
+*.log
